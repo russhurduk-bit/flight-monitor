@@ -1,0 +1,19 @@
+[
+  {
+    "id": "02e58eeb",
+    "from": "MOW",
+    "to": "BKK",
+    "fromCity": "Москва",
+    "toCity": "Бангкок",
+    "departDate": "2026-03-30",
+    "returnDate": "2026-04-05",
+    "passengers": 3,
+    "chatId": "-1003861461132",
+    "active": true,
+    "minPrice": 1939,
+    "minPriceDate": "2026-03-23T03:19:57.926Z",
+    "lastCheck": "2026-03-25T08:27:55.728Z",
+    "lastPrice": 1973,
+    "createdAt": "2026-03-21T21:24:42.485Z"
+  }
+]

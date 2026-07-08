@@ -1,0 +1,10 @@
+{
+  "name": "flight-monitor",
+  "version": "1.0.0",
+  "description": "Flight price monitor with Telegram alerts",
+  "scripts": {
+    "check": "node monitor.js",
+    "cli": "node cli.js"
+  },
+  "dependencies": {}
+}
